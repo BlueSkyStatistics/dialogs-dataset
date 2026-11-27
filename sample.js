@@ -51,7 +51,7 @@ BSkyLoadRefresh('{{selected.grp1 | safe}}{{selected.dsname | safe}}')
                 el: new inputSpinner(config, {
                     no: 'percentage',
                     label: sample.t('percentage'),
-                    style: "ml-2",
+                    style: "ms-2",
                     min: 0,
                     max: 100,
                     step: 1,
@@ -67,7 +67,7 @@ BSkyLoadRefresh('{{selected.grp1 | safe}}{{selected.dsname | safe}}')
                     min: 1,
                     max: 9999999,
                     step: 1,
-                    style: "ml-2",
+                    style: "ms-2",
                     value: 1,
                     extraction: "NoPrefix|UseComma"
                 })
